@@ -55,19 +55,19 @@ Generate locked, finalized salary batches. From these batches, instantly create:
 
 ### 📊 1. Interactive Dashboard
 *Track net payouts over the last 12 months, and instantly view your active workforce statistics.*<br>
-<img src="docs/dashboard-placeholder.png" width="800" alt="Dashboard View" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
+<img src="assets/dashboard.png" width="800" alt="Dashboard View" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
 
-### 👥 2. Employee Master Data
+### 👥 2. Company data & setting
 *Manage personal info (including Father/Husband name), statutory numbers, and bank details.*<br>
-<img src="docs/employee-list-placeholder.png" width="800" alt="Employee Management" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
+<img src="assets/setting.png" width="800" alt="Employee Management" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
 
 ### 📂 3. Nested Data Entry
 *Clean, logical grouping by Branch > Department > Designation. Prevents screen clutter!*<br>
-<img src="docs/data-entry-placeholder.png" width="800" alt="Data Entry View" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
+<img src="assets/data_entry.png" width="800" alt="Data Entry View" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />-
 
-### 🖨️ 4. Automated PDF Payslips
+### 🖨️ 4. Automated reports
 *One-click generation of beautifully formatted PDF payslips.*<br>
-<img src="docs/payslip-placeholder.png" width="600" alt="PDF Payslip" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
+<img src="docs/reports.png" width="600" alt="PDF Payslip" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
 
 </div>
 
