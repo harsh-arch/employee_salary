@@ -67,7 +67,7 @@ Generate locked, finalized salary batches. From these batches, instantly create:
 
 ### 🖨️ 4. Automated reports
 *One-click generation of beautifully formatted PDF payslips.*<br>
-<img src="docs/reports.png" width="600" alt="PDF Payslip" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
+<img src="assets/reports.png" width="600" alt="PDF Payslip" style="border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;" />
 
 </div>
 
@@ -92,7 +92,7 @@ Because this application relies on file-based storage, you can have it running i
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/yourusername/hr-salary-portal.git
+git clone [https://github.com/harsh-arch/employee_salary.git]
 cd hr-salary-portal
 ```
 
