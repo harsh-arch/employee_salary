@@ -1,0 +1,66 @@
+EmployeeID,Name,FatherHusbandName,DOJ,DOB,UAN,AadharNo,PAN,Branch,Designation,BasicSalary,HRA,ConveyanceAllowance,OtherAllowances,BankAccountNo,BankName,IFSCCode,PF_Enabled,ESI_Enabled,Status,SalaryType,DailyWage
+1,Arjun,Rajman,,,,,,Loading,Loading,0,0,0,0,,,,False,False,Active,Active,500
+2,Arjun,Phuddan,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+3,Anup Kumar,Gudduram,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+4,Jawaharlal,Lalshah Prasad,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+5,Shiv Prasad,Mohrat,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+6,Meba Mistri,Govind Mistri,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+7,Monu,Suraj,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+8,Niranjan,Mallhar,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+9,Dhukhi,Lalman,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+10,Anil,Mohit,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+11,Sunil,Molhu,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+12,Gauri,Chandrakesh,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+13,Sheela,Uma Shankar,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+14,Suneeta,Ashok Srivastava,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+15,Sheela Raj,Uma Shankar,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+16,Reena,Pappu,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+17,Ruby Devi,Balmiki Mahto,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+18,Anita Dube,Shudhama Sha,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,405
+19,Himansu,Rajesh,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+20,Nanak chand,Ramlal,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+21,Shubham,,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+22,Arman,Raju,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+23,Eshan,Gafram,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+24,Niraj,Ram Bechan,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+25,Shani,Budhaman,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+26,Mritunjay,Jay Murat,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+27,Irshad,Isiyak,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+28,Balram,Shiv Kumar,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+29,Hasan,Aslam,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+30,Avadhesh,Rajesh,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+31,Anhrhit ram,Kanhaiya,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+32,Sharif,Rajesh Khan,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+33,Chandu,Foujdar,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+34,Rudal,Suresh,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+35,Shailesh,Ram Samuj,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+36,Gautam,Tiju,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+37,Ramsakal,Chhotak,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+38,Satish Kumar,Bechan,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+39,Vinay Kumar,Ram Das,,,,,,Loading,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,500
+40,Bavita,Vishkar,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+41,Aruna,Papu Rawat,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+42,Reena Devi,Pappu,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+43,Malti,,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+44,Reena Devi,Pankaj,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,405
+45,Chanda Devi,Dharamraj Singh,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,405
+46,Vivek,Sharwan,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+47,Arvind,Rambriksh,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+48,Govind,Rambriksh,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+49,Chandan,Raghuveer,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+50,Jainish,Apis Bhai Patel,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+51,Ramesh,Chandrika,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+52,Aavadesh,Rajesh,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+53,Arman,Asim,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+54,Bhola,Rajendra,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+55,Umesh Mahto,Harinarayan,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+56,Rahul,,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+57,Jeetu,Chandra pal,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+58,Vishal,Ramabhadh,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+59,Kanchan,Sugriv,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+60,Seeta,Tirathram,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+61,Amrita Devi,Umesh Mahto,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+62,Bali ram,Shiv Kumar,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+63,Sunita Yadav,Ravi Yadav,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,360
+64,Manish,Suresh,,,,,,Packing,0,0,0,0,,,,,FALSE,FALSE,Active,Daily,400
+65,Eshmile,Jhuman Miya,,,,,,Packing,0,0,0,0,0,,,,False,False,Active,Daily,400

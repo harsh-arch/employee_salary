@@ -1,0 +1,89 @@
+
+<!-- Add/Edit Employee Modal -->
+<div class="modal fade" id="employeeFormModal" tabindex="-1"><div class="modal-dialog modal-xl"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title" id="employeeFormModalLabel">Employee Details</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body"><form id="employeeForm"><input type="hidden" name="EmployeeID"><div class="row">
+        <div class="col-md-4 mb-3"><label class="form-label">Name</label><input type="text" class="form-control" name="Name" required></div>
+        <div class="col-md-4 mb-3"><label class="form-label">Father/Husband Name</label><input type="text" class="form-control" name="FatherHusbandName"></div>
+        <div class="col-md-4 mb-3"><label class="form-label">Designation</label><div class="input-group"><select class="form-select" name="Designation" id="designationSelect"></select><button class="btn btn-outline-secondary" type="button" id="addNewDesignationBtn" title="Add New Designation">Add</button></div></div>
+        <div class="col-md-3 mb-3"><label class="form-label">DOJ</label><input type="date" class="form-control" name="DOJ"></div>
+        <div class="col-md-3 mb-3"><label class="form-label">DOB</label><input type="date" class="form-control" name="DOB"></div>
+        <div class="col-md-3 mb-3"><label class="form-label">Branch</label><input type="text" class="form-control" name="Branch"></div>
+        <div class="col-md-3 mb-3"><label class="form-label">Status</label><select class="form-select" name="Status"><option value="Active">Active</option><option value="Inactive">Inactive</option></select></div>
+        <hr class="my-2"><h5 class="mt-2">Salary Details</h5>
+        <div class="col-md-3 mb-3"><label class="form-label">Salary Type</label><select class="form-select" name="SalaryType" id="salaryTypeSelect"><option value="Monthly">Monthly</option><option value="Daily">Daily</option></select></div>
+        <div class="col-md-9" id="monthlyFieldsContainer"><div class="row">
+            <div class="col-md-4 mb-3"><label class="form-label">Basic Salary</label><input type="number" step="0.01" class="form-control" name="BasicSalary" value="0"></div>
+            <div class="col-md-4 mb-3"><label class="form-label">HRA</label><input type="number" step="0.01" class="form-control" name="HRA" value="0"></div>
+            <div class="col-md-4 mb-3"><label class="form-label">Conveyance</label><input type="number" step="0.01" class="form-control" name="ConveyanceAllowance" value="0"></div>
+        </div></div>
+        <div class="col-md-3 mb-3" id="dailyWageContainer"><label class="form-label">Daily Wage</label><input type="number" step="0.01" class="form-control" name="DailyWage" value="0"></div>
+        <div class="col-md-3 mb-3"><label class="form-label">Other Allowances</label><input type="number" step="0.01" class="form-control" name="OtherAllowances" value="0"></div>
+
+        <hr class="my-2"><h5 class="mt-2">Bank & Statutory Details</h5>
+        <div class="col-md-4 mb-3"><label class="form-label">Bank Name</label><div class="input-group"><select class="form-select" name="BankName" id="bankSelect"></select><button class="btn btn-outline-secondary" type="button" id="addNewBankBtn" title="Add New Bank">Add</button></div></div>
+        <div class="col-md-4 mb-3"><label class="form-label">Bank Account No</label><input type="text" class="form-control" name="BankAccountNo"></div>
+        <div class="col-md-4 mb-3"><label class="form-label">IFSC Code</label><input type="text" class="form-control" name="IFSCCode"></div>
+        <div class="col-md-4 mb-3"><label class="form-label">UAN</label><input type="text" class="form-control" name="UAN"></div>
+        <div class="col-md-4 mb-3"><label class="form-label">Aadhar No</label><input type="text" class="form-control" name="AadharNo"></div>
+        <div class="col-md-4 mb-3"><label class="form-label">PAN</label><input type="text" class="form-control" name="PAN"></div>
+        <div class="col-md-6 form-check form-switch mt-4 ps-5"><input class="form-check-input" type="checkbox" role="switch" name="PF_Enabled" id="pfSwitch"><label class="form-check-label" for="pfSwitch">PF Deduction Enabled</label></div>
+        <div class="col-md-6 form-check form-switch mt-4 ps-5"><input class="form-check-input" type="checkbox" role="switch" name="ESI_Enabled" id="esiSwitch"><label class="form-check-label" for="esiSwitch">ESI Deduction Enabled</label></div>
+    </div></form></div>
+    <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button><button type="button" class="btn btn-primary" id="saveEmployeeForm">Save</button></div>
+</div></div></div>
+
+<!-- Employee Profile Modal -->
+<div class="modal fade" id="employeeProfileModal" tabindex="-1"><div class="modal-dialog modal-xl"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title" id="employeeProfileModalLabel">Employee Profile</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body" id="employeeProfileBody">
+        <div class="text-center"><div class="spinner-border" role="status"><span class="visually-hidden">Loading...</span></div></div>
+    </div>
+    <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+</div></div></div>
+
+<!-- Bulk Import Modal -->
+<div class="modal fade" id="bulkImportModal" tabindex="-1"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title">Bulk Employee Import</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body">
+        <form id="bulkImportForm" enctype="multipart/form-data">
+            <p>Upload a CSV or Excel file to import multiple employees. For best results, download the master list as a CSV to use as a template.</p>
+            <div class="mb-3">
+                <label for="employeeFile" class="form-label">Select File (.csv, .xlsx)</label>
+                <input class="form-control" type="file" name="employee_file" id="employeeFile" accept=".csv,.xlsx,.xls" required>
+            </div>
+        </form>
+    </div>
+    <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-success" id="processImportBtn">
+            <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+            Import Data
+        </button>
+    </div>
+</div></div></div>
+
+<!-- Settings Modal -->
+<div class="modal fade" id="settingsModal" tabindex="-1"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title">System Settings</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body"><form id="settingsForm">
+        <h5>Company Details (for Payslips)</h5><hr>
+        <div class="row"><div class="col-md-12 mb-3"><label class="form-label">Company Name</label><input type="text" class="form-control" id="setting_name"></div>
+        <div class="col-md-6 mb-3"><label class="form-label">Address Line 1</label><input type="text" class="form-control" id="setting_address_line1"></div>
+        <div class="col-md-6 mb-3"><label class="form-label">Address Line 2</label><input type="text" class="form-control" id="setting_address_line2"></div></div>
+        <h5 class="mt-3">Salary Settings</h5><hr>
+        <div class="row"><div class="col-md-4 mb-3"><label class="form-label">PF Rate (%)</label><input type="number" step="0.01" class="form-control" id="setting_pf_rate"></div>
+        <div class="col-md-4 mb-3"><label class="form-label">ESI Employee Rate (%)</label><input type="number" step="0.01" class="form-control" id="setting_esi_employee_rate"></div>
+        <div class="col-md-4 mb-3"><label class="form-label">ESI Gross Salary Cap</label><input type="number" step="0.01" class="form-control" id="setting_esi_gross_cap"></div></div>
+        <h5 class="mt-3">Security</h5><hr>
+        <div class="row"><div class="col-md-6 mb-3"><label class="form-label">New Password (leave blank to keep)</label><input type="password" class="form-control" id="setting_new_password"></div></div>
+    </form></div>
+    <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button><button type="button" class="btn btn-primary" id="saveSettingsBtn">Save Settings</button></div>
+</div></div></div>
+
+<!-- Confirmation Modal -->
+<div class="modal fade" id="confirmModal" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title" id="confirmModalLabel">Confirm Action</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body" id="confirmModalBody">Are you sure?</div>
+    <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button><button type="button" class="btn btn-danger" id="confirmModalButton">Confirm</button></div>
+</div></div></div>

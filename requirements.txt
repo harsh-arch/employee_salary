@@ -1,0 +1,6 @@
+
+Flask==2.2.2
+pandas==1.5.3
+openpyxl==3.0.10
+fpdf2==2.7.4
+inflect==6.0.4

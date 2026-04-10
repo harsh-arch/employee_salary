@@ -1,0 +1,2 @@
+EmployeeID,Name,FatherHusbandName,DOJ,DOB,UAN,AadharNo,PAN,Branch,Designation,BasicSalary,HRA,ConveyanceAllowance,OtherAllowances,BankAccountNo,BankName,IFSCCode,PF_Enabled,ESI_Enabled,Status,SalaryType,DailyWage
+1,punjab,ram,,,,,,,Accountant,50000,0,0,0,017010100024574,State Bank of India,,False,False,Active,Monthly,0

@@ -1,0 +1,2 @@
+EmployeeID,Name,Designation,WorkingDays,BillingDaysInMonth,MonthlyBasic,HRA,ConveyanceAllowance,OtherAllowances,OT_Pay,Bonus,GrossEarnings,PF_Deduction,ESI_Deduction,AdvanceDeduction,TotalDeductions,NetSalary
+1,punjab,Accountant,32.0,30.0,53333.33,0.0,0.0,0.0,0.0,0.0,53333.33,0,0,6.0,6.0,53327.33

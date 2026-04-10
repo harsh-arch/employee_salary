@@ -1,0 +1,93 @@
+{% extends "_base.html" %}
+{% block body %}
+            <div class="row mb-4">
+                <div class="col-lg-7">
+                    <h4 class="mb-2">Dashboard <span id="dashboard-month-year" class="text-muted fs-5"></span></h4>
+                    <div id="dashboard-cards" class="row"></div>
+                </div>
+                <div class="col-lg-5">
+                    <h4 class="mb-2">Salary Trend (Last 12 Months)</h4>
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <canvas id="salaryTrendChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <ul class="nav nav-tabs" id="main-tabs" role="tablist">
+                <li class="nav-item" role="presentation"><button class="nav-link active" id="employee-tab" data-bs-toggle="tab" data-bs-target="#employee-panel" type="button"><i class="bi bi-people-fill me-1"></i>1. Employees</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="data-entry-tab" data-bs-toggle="tab" data-bs-target="#data-entry-panel" type="button"><i class="bi bi-pencil-square me-1"></i>2. Data Entry</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="calculation-tab" data-bs-toggle="tab" data-bs-target="#calculation-panel" type="button"><i class="bi bi-calculator-fill me-1"></i>3. Calculation</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="reports-tab" data-bs-toggle="tab" data-bs-target="#reports-panel" type="button"><i class="bi bi-file-earmark-text-fill me-1"></i>4. View Reports</button></li>
+            </ul>
+
+            <div class="tab-content" id="myTabContent">
+                <!-- 1. Employee Management Panel -->
+                <div class="tab-pane fade show active" id="employee-panel" role="tabpanel">
+                    <div class="card mt-3"><div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+                        <h5 class="mb-0">Employee Master Data</h5>
+                        <div>
+                            <button class="btn btn-primary" id="addNewEmployeeBtn"><i class="bi bi-person-plus"></i> Add New</button>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#bulkImportModal"><i class="bi bi-upload"></i> Bulk Import</button>
+                            <div class="btn-group">
+                                <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-download"></i> Export Master List</button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="/download/employees.csv">As CSV (Template)</a></li>
+                                    <li><a class="dropdown-item" href="/export/employees/excel">As Formatted Excel</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div><div class="card-body">
+                        <table id="employeeTable" class="table table-striped dt-responsive nowrap" style="width:100%">
+                            <thead><tr><th>ID</th><th>Name</th><th>Designation</th><th>Salary Type</th><th>Status</th><th>Actions</th></tr></thead><tbody></tbody>
+                        </table>
+                    </div></div>
+                </div>
+                <!-- 2. Salary Data Entry Panel -->
+                <div class="tab-pane fade" id="data-entry-panel" role="tabpanel">
+                    <div class="card mt-3"><div class="card-header"><h5 class="mb-0">Step 2: Input Monthly Salary Data</h5></div>
+                    <div class="card-body">
+                        <div class="row mb-3 gx-2 gy-2 align-items-end">
+                            <div class="col-md-2 col-sm-6"><label class="form-label">Month</label><select id="salaryMonth" class="form-select"></select></div>
+                            <div class="col-md-2 col-sm-6"><label class="form-label">Year</label><select id="salaryYear" class="form-select"></select></div>
+                            <div class="col-md-2 col-sm-6"><label class="form-label">Billing Days</label><input type="number" class="form-control" id="totalDaysInMonth" value="30"></div>
+                            <div class="col-md-6 col-sm-12"><div class="input-group"><select class="form-select" id="applyFieldSelect" style="max-width: 150px;"><option value="work_days">Work Days</option><option value="ot_hours">OT (Hrs)</option><option value="bonus">Bonus</option><option value="advance">Advance</option></select><input type="number" class="form-control" id="applyValueInput" placeholder="Value"><button class="btn btn-info" id="applyToSelectedBtn" type="button">Apply to Selected</button></div></div>
+                        </div>
+                        <div class="alert alert-info"><i class="bi bi-info-circle-fill me-2"></i>Enter data for active employees below. Live calculations will show as you type. Use 'Load/Refresh' if you change the month/year.</div>
+                        <div class="accordion" id="salary-data-accordion"></div>
+                    </div><div class="card-footer text-end">
+                        <button class="btn btn-primary" id="loadMonthlyDataBtn"><i class="bi bi-arrow-clockwise"></i> Load/Refresh Data</button>
+                        <button class="btn btn-warning" id="saveMonthlyDataBtn"><i class="bi bi-save"></i> Save Progress</button>
+                    </div></div>
+                </div>
+                <!-- 3. Salary Calculation Panel -->
+                <div class="tab-pane fade" id="calculation-panel" role="tabpanel">
+                     <div class="card mt-3"><div class="card-header"><h5 class="mb-0">Step 3: Finalize Salaries</h5></div>
+                     <div class="card-body text-center">
+                         <div class="alert alert-warning"><i class="bi bi-exclamation-triangle-fill me-2"></i>Ensure you have **saved all progress** in the 'Data Entry' tab for the correct month before proceeding. This action will generate the final reports for the selected period.</div>
+                         <button class="btn btn-danger btn-lg mt-3" id="generateReportBtn"><i class="bi bi-calculator"></i> Calculate & Generate Final Reports</button>
+                     </div></div>
+                </div>
+                <!-- 4. Reports Panel -->
+                <div class="tab-pane fade" id="reports-panel" role="tabpanel">
+                     <div class="card mt-3"><div class="card-header"><h5 class="mb-0">Step 4: View Salary Register & Download</h5></div>
+                     <div class="card-body">
+                         <div class="row mb-3 gx-3 gy-2 align-items-end bg-light p-3 rounded">
+                            <div class="col-md-3"><label class="form-label"><strong>Filter by Period</strong></label><select id="reportFilterType" class="form-select"><option value="month">Monthly</option><option value="quarter">Quarterly</option><option value="year">Yearly</option></select></div>
+                            <div class="col-md-4"><label class="form-label"><strong>Select Report</strong></label><select id="reportPeriodSelect" class="form-select"></select></div>
+                            <div class="col-md-2"><button class="btn btn-primary w-100" id="loadReportBtn">Load Report</button></div>
+                            <div class="col-md-3" id="reportDownloadActions" style="display: none;">
+                                <label class="form-label"><strong>Download As</strong></label>
+                                <div class="btn-group w-100"><a href="#" id="downloadDetailedExcelBtn" class="btn btn-success" target="_blank">Register (XLSX)</a><a href="#" id="downloadBankFileBtn" class="btn btn-info" target="_blank">Bank File (XLSX)</a></div>
+                            </div>
+                         </div>
+                         <div id="report-display-area">
+                            <div class="alert alert-secondary text-center" id="report-placeholder">Select a period and click "Load Report" to view data.</div>
+                            <div id="report-download-links-final" class="my-3 text-center"></div>
+                            <div class="accordion" id="salary-reports-accordion"></div>
+                         </div>
+                     </div></div>
+                </div>
+            </div>
+        {% endblock %}
